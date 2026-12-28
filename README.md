@@ -22,3 +22,4 @@ You can also move the binary to your `$PATH` to run it from anywhere:
 ```bash
   cp target/release/paletters ~/.local/bin/
 ```
+p.s: This is AI-generated code, so yeah-be careful here.
